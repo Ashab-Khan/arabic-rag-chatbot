@@ -1,0 +1,14 @@
+streamlit>=1.32.0
+langchain>=0.1.12
+langchain-community>=0.0.28
+langchain-groq>=0.1.2
+python-dotenv>=1.0.0
+transformers>=4.38.2
+torch>=2.5.0
+chromadb>=0.4.24
+requests>=2.31.0
+sentencepiece>=0.2.0
+huggingface-hub>=0.21.4
+sentence-transformers>=2.6.1
+pytesseract>=0.3.10
+pdf2image>=1.17.0
